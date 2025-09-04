@@ -1,0 +1,12 @@
+
+docker-compose.yml:
+
+version: '3.8'
+services:
+  ai-assistant:
+    build: .
+    ports:
+      - "3002:3002"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+    restart: unless-stopped
